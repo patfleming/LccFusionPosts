@@ -40,7 +40,7 @@ and make the most of this part of the Fusion ecosystem.
 
 ## What this episode covers
 
-### 🗂️ **Two Types of Content on the Posts Site**
+### **Two Types of Content on the Posts Site**
 
 The LCC Fusion Posts site has two primary roles:
 
@@ -52,7 +52,7 @@ to follow along with the slides, diagrams, and references.
 
 ---
 
-### 🧭 **Navigating the Posts Website**
+### **Navigating the Posts Website**
 
 Nelson and Harrison explain how to browse the Posts site effectively:
 
@@ -64,7 +64,7 @@ Nelson and Harrison explain how to browse the Posts site effectively:
 
 ---
 
-### 🔗 **How the Posts Site Fits into the Fusion Ecosystem**
+### **How the Posts Site Fits into the Fusion Ecosystem**
 
 This episode also describes how the Posts site works together with:
 
@@ -84,7 +84,7 @@ Together, these three resources form a complete learning path:
 
 ---
 
-### 🚀 **Using the Posts Site Effectively**
+### **Using the Posts Site Effectively**
 
 The podcast highlights a smooth workflow:
 
@@ -98,13 +98,13 @@ helping you learn the Fusion system at your own pace.
 
 ---
 
-## 🎬 YouTube Video
+## YouTube Video
 
 *(Insert your YouTube link once available.)*
 
 ---
 
-## 📂Downloads and Documentation
+## Downloads and Documentation
 
 - **LCC Fusion Documentation:** https://patfleming.github.io/LccFusionProject/  
 - **GitHub Repository:** https://github.com/patfleming/LccFusionProject  

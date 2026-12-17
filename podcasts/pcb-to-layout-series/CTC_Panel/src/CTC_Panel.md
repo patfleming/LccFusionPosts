@@ -63,7 +63,7 @@ All technical content and project decisions are fully human-authored.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/01_Half_Siding_Introduction.png)
 
 ```md
 # From PCB to a CTC Panel
@@ -109,7 +109,7 @@ the PCB to layout operation.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/02_Half_Siding_Scope.png)
 
 ```md
 # Start With the Railroad
@@ -155,7 +155,7 @@ the position of a switch.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/03_Digital_64_IO_Board.png)
 
 ```md
 # Digital 64 I/O Board
@@ -204,7 +204,7 @@ boards when an installation needs more capacity.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/04_CTC_Architecture.png)
 
 ```md
 # One Event-Based System
@@ -254,7 +254,7 @@ lamps.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/05_LCC_Event_Integration.png)
 
 ```md
 # LCC Events Connect the Boards
@@ -327,7 +327,7 @@ are useful without adding another dedicated wire back to the CTC panel.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/06_Printable_CTC_Parts.png)
 
 ```md
 # Open-Source 3D Panel System
@@ -388,7 +388,7 @@ Together, these assets form a coordinated panel-building system.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/PCB_to_Layout.png)
 
 ```md
 # Quick Start or Customize
@@ -452,7 +452,7 @@ and 3MF sets from the supplied user manifest.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/PCB_to_Layout.png)
 
 ```md
 # Half Siding Slicer Project
@@ -510,7 +510,7 @@ still allowing each plate to be prepared and printed independently.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/07_Half_Siding_Planning.png)
 
 ```md
 # Plan Before Printing
@@ -561,7 +561,7 @@ form one complete workflow.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/08_Half_Siding_Configurations.png)
 
 ```md
 # Half Siding Example
@@ -610,7 +610,7 @@ packaged differently without changing the underlying LCC event plan.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/09_Mounting_And_Drill_Guides.png)
 
 ```md
 # Complete the Physical Panel
@@ -670,7 +670,7 @@ connection or using twisted wire caps.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/10_No_Solder_Wiring.png)
 
 ```md
 # From Wires to Event IDs
@@ -737,7 +737,7 @@ across the remaining board connectors.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/11_Confirmed_Operation.png)
 
 ```md
 # Test the Complete Path
@@ -784,7 +784,7 @@ line assignments, and Event IDs much easier to find.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../images/12_Modular_Expansion.png)
 
 ```md
 # Start Small and Expand
@@ -849,7 +849,7 @@ beyond a single example.
 
 (font-size: 20)
 
-![contain](../png/ctc-planning-guide.png)
+![contain](../images/ctc-planning-guide.png)
 
 ```md
 # Build Your Fusion CTC Panel
@@ -890,7 +890,7 @@ project.
 
 (font-size: 20)
 
-![contain](../png/PCB_to_Layout.png)
+![contain](../png/13_Final_Montage.png)
 
 ```md
 # PCB to Layout

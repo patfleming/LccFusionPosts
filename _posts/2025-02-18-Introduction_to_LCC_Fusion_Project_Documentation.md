@@ -69,7 +69,7 @@ So, did I succeed in creating documentation that **actually helps users?** I bel
 
 This project started with me **learning electronics and PCB design from scratch**, and now it’s a resource for others—**model railroaders who want advanced automation on their layouts as DIYers.** If you’re looking to explore **LCC automation** with **clear, structured guidance**, this documentation is designed to **help you succeed.**
 
-## 📂 Documentation Website
+## Documentation Website
 
 - [LCC Fusion Documentation](https://patfleming.github.io/LccFusionProject/)
 - [Understanding LCC Fusion](https://patfleming.github.io/LccFusionProject/fusion-understanding)

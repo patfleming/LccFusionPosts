@@ -57,17 +57,17 @@ Fusion’s open-design philosophy is fundamental — not optional.
 
 The podcast breaks the system into three clear tiers:
 
-### 🧠 **Tier 1 — The Node Card**  
+### **Tier 1 — The Node Card**  
 The processor.  
 Runs logic, talks CAN, and defines the *type* of node.  
 Fusion already has **three different Node boards**, each based on a different ESP32 family.
 
-### ⚙️ **Tier 2 — The I/O Cards**  
+### **Tier 2 — The I/O Cards**  
 Function-specific cards that do the actual work:  
 Turnouts, Signals, Detection, Audio, Sensors, PWM, etc.  
 More than **10 different I/O cards** already exist.
 
-### 🔌 **Tier 3 — Breakout Boards + Devices**  
+### **Tier 3 — Breakout Boards + Devices**  
 The bridge to the real world.  
 Breakouts adapt the I/O card signals to motors, LEDs, coils, servos, and sensors.  
 A single card often supports **multiple breakout boards** — for example, the Turnout Card works with stall motors, servos, twin-coil machines, and relay-driven systems.

@@ -1,6 +1,6 @@
 ---
 background: ukulele-1 0.5 fade-in fade-out
-voice: Bill
+voice: Jack
 size: 720p
 transition: crossfade 0.1
 target: online

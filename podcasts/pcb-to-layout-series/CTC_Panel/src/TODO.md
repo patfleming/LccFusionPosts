@@ -14,29 +14,34 @@
   - Unused supplied parts retained on a separate plate for later copying.
 - [ ] `OpenSCAD_Customizer.png`
   - Part Selection and the applicable Customizer feature sections.
-- [ ] Optional Half Siding paper sketch.
 
 Use 1920 x 1080 PNG screenshots when practical. The CrealityPrint interface,
 plate tabs, part colors, and relevant controls should remain visible.
 
-## Fusion Visuals
+## Generated Slide Artifacts
 
-- [ ] Introduction: finished Half Siding panel.
-- [ ] Panel scope: labeled Half Siding track diagram.
-- [ ] Digital 64 I/O Board PCB and connector overview.
-- [ ] Fusion CTC architecture diagram.
-- [ ] Multi-board LCC Event diagram showing the Digital 64 I/O, BOD, Turnout,
-      and Signal cards.
-- [ ] OpenSCAD assembled view and printable-parts montage.
-- [ ] Planning sketch beside the rendered Half Siding panel.
-- [ ] Both Half Siding panel configurations.
-- [ ] Board mounting, cable-guide, and indicator drill-guide illustration.
-- [ ] Patch-cable pigtail, two-position connector, prewired LED, and sample
-      line-assignment table.
-- [ ] Before/after operating states for requests and confirmed indicators.
-- [ ] Modular panel and expansion example.
+- [x] Rendered Half Siding introduction.
+- [x] Labeled Half Siding panel scope.
+- [x] Digital 64 I/O Board mounting-outline overview.
+- [x] Fusion CTC architecture diagram.
+- [x] Multi-board LCC Event diagram.
+- [x] OpenSCAD assembled view and printable-parts montage.
+- [x] Half Siding planning diagram beside the rendered panel.
+- [x] Both Half Siding panel configurations.
+- [x] Board mounting and indicator drill-guide illustration.
+- [x] No-solder wiring and sample line-assignment table.
+- [x] Static request and confirmed-indicator states.
+- [x] Modular panel expansion example.
 - [x] CTC Planning Guide QR PNG.
-- [ ] Final PCB-to-panel montage with clear space for YouTube end-screen links.
+- [x] Final PCB-to-panel montage with end-screen space.
+
+## Replacement or Optional Visuals
+
+- [ ] Replace the Digital 64 I/O mounting-outline image with a final PCB
+      top-view image showing components and connectors.
+- [ ] Optional finished physical Half Siding panel photograph for the opening.
+- [ ] Optional Half Siding paper sketch for the planning scene.
+- [ ] Optional back-of-panel photograph showing the mounted board and wiring.
 
 ## Animated Visuals
 

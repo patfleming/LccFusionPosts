@@ -41,14 +41,14 @@ The BSD Card is Fusion’s electrical “first responder,” and this episode ex
 
 ## What these episodes cover
 
-### 🔥 **What Block Short Detection Really Means**
+### **What Block Short Detection Really Means**
 
 - Why certain blocks—mainlines, yard throats, and crossovers—need **local, immediate protection**
 - How the BSD Card protects **four blocks** independently
 - Why short recovery happens *on the card itself*, not at the booster
 - How BSD Cards prevent wide-area shutdowns and keep trains moving
 
-### 🔌 **How the BSD Card Works**
+### **How the BSD Card Works**
 
 - Reading digital current levels to determine **clear**, **occupied**, or **shorted**
 - How the BSD uses its on-board ESP32 to debounce, filter, and interpret block current
@@ -57,7 +57,7 @@ The BSD Card is Fusion’s electrical “first responder,” and this episode ex
 - When and why the BSD reports states to the Node Card instead of publishing events directly
 - LED indicators for each block to simplify testing and troubleshooting
 
-### 🧱 **The Block Breakout Board**
+### **The Block Breakout Board**
 
 - The wiring layer for four blocks  
 - Simplifies feeder wiring and reduces clutter under the layout  
@@ -65,14 +65,14 @@ The BSD Card is Fusion’s electrical “first responder,” and this episode ex
 - Uses standard network cables for clean, reliable connections  
 - Helps isolate wiring issues before connecting to electronics
 
-### 🤖 **Integrating the BSD into a Fusion Layout**
+### **Integrating the BSD into a Fusion Layout**
 
 - How the BSD Card sends clean state updates to the Node Card via I2C  
 - How the Node Card publishes LCC events for automation  
 - Signals, routes, and logic reacting instantly to short or occupancy events  
 - Short events triggering **operator alerts**, **voice messages**, or **safety interlocks**
 
-### ⚙️ **Configuring the BSD Card**
+### **Configuring the BSD Card**
 
 - Setting the **occupancy current range** for your locomotives
 - Using defaults for turnout cards
@@ -82,7 +82,7 @@ The BSD Card is Fusion’s electrical “first responder,” and this episode ex
 - Logic statements defined by simple **conditions and actions**  
   (e.g., *If Block 3 is shorted → Set Signal to Stop*)
 
-### 🔧 **Best Practices**
+### **Best Practices**
 
 - Test using the Node Card’s **self-test** to confirm I2C connection and EEPROM identity
 - Use a small load to verify occupancy thresholds

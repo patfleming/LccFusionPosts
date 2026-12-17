@@ -68,7 +68,7 @@ It is a **hardware architecture** designed to make layout automation:
 It does this by enforcing **clear separation of responsibilities** across four physical layers:
 
 1. **Node (Intelligence)**  
-   Where decisions are made and events are produced or consumed.
+   Where devices make decisions, produce events, and respond to them.
 
 2. **Coordination (Bus & Hub)**  
    Where power and communication are distributed in a controlled, predictable way.

@@ -1,5 +1,8 @@
 ---
 title: "Revolutionizing Model Railroads: The Power of LCC in Train Station Automation"
+ai:
+  roles: [planner]
+  stages: [learn, plan]
 excerpt: "Discover the LCC Fusion Project's breakthrough in model railroading, where advanced LCC technology brings train stations to life. From detection to precise control over train movements and ambient sounds, learn how this project elevates the hobby by seamlessly integrating loco horns, station announcements, and automated train operations for an unprecedented level of realism."
 
 date: 2025-11-20

@@ -20,7 +20,7 @@ tags:
 
 LCC Fusion did not start with hardware. It started with an architectural idea.
 
-When I first encountered **NMRA Layout Command Control (LCC)** several years ago, what stood out wasn’t the specification itself—it was the model. Inputs and outputs were intentionally decoupled. Devices didn’t need to know about each other. Everything communicated through something deliberately simple: **events that were produced and consumed**.
+When I first encountered **NMRA Layout Command Control (LCC)** several years ago, what stood out wasn’t the specification itself—it was the model. Inputs and outputs were intentionally decoupled. Devices didn’t need to know about each other. Everything communicated through something deliberately simple: **events that devices produced and responded to**.
 
 That single decision changed everything.
 
@@ -82,7 +82,7 @@ Other interactions are expressive. Configured text messages are converted to spe
 
 What matters is not the individual technologies. Many of these components exist elsewhere in isolation. What matters is that **none of them required architectural change**.
 
-Each of these capabilities—optical detection, ultrasonic sensing, NFC identification, voice control, audio feedback—was integrated by producing and consuming events. Cards specialize in detection, control, or feedback. Breakout boards adapt those cards to real-world devices. The interaction model remains the same.
+Each of these capabilities—optical detection, ultrasonic sensing, NFC identification, voice control, audio feedback—was integrated by producing and responding to events. Cards specialize in detection, control, or feedback. Breakout boards adapt those cards to real-world devices. The interaction model remains the same.
 
 This is where the layered architecture earns its keep.
 
@@ -102,7 +102,7 @@ When I read an article on **Hackaday.io**, I no longer see a standalone device o
 
 More importantly, I ask whether it could fit into a larger system without standing alone.
 
-Could this capability be expressed as events that are produced or consumed?  
+Could devices implement this capability by producing or responding to events?  
 Could it be implemented as a card and a breakout board that integrates cleanly with what already exists?  
 Could it participate in the same interaction model rather than introducing a parallel one?
 

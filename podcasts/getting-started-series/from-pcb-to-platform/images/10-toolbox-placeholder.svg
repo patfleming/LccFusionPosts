@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#071b35"/>
+  <rect x="40" y="40" width="1200" height="640" rx="28" fill="none" stroke="#20c7df" stroke-width="3" stroke-dasharray="14 12"/>
+  <text x="640" y="245" fill="#7be7f4" font-family="Arial, sans-serif" font-size="28" text-anchor="middle">TEMPORARY VISUAL PLACEHOLDER</text>
+  <text x="640" y="330" fill="#ffffff" font-family="Arial, sans-serif" font-size="48" font-weight="bold" text-anchor="middle">A Broad Development Toolbox</text>
+  <text x="640" y="405" fill="#c8d9e8" font-family="Arial, sans-serif" font-size="28" text-anchor="middle">Firmware • Web • PCB • 3D • Automation • Publishing</text>
+  <text x="640" y="475" fill="#20c7df" font-family="Arial, sans-serif" font-size="24" text-anchor="middle">Final visual: tool groups connected through Codex and Fusion Build</text>
+</svg>

@@ -35,7 +35,7 @@ We also look at how these fit the needs of **planners**, **builders**, **install
 
 Join Nelson and Harrison as they explore:
 
-### 🔧 **Key Topics Covered**
+### **Key Topics Covered**
 
 - What a **Fusion Card** is and why each one has a single, focused purpose
 - The role of the **Node Card** as the “local brain” of each layout area
@@ -48,7 +48,7 @@ Join Nelson and Harrison as they explore:
 - Best practices when starting your Fusion layout
 - How Fusion grows one card at a time
 
-### 🧩 **What Makes LCC Fusion Different?**
+### **What Makes LCC Fusion Different?**
 
 Fusion builds on the LCC architecture, adding:
 
@@ -58,7 +58,7 @@ Fusion builds on the LCC architecture, adding:
 - Plug-and-play card detection
 - Modular hardware (cards + breakout boards)
 
-### 📺 **Future Episodes**
+### **Future Episodes**
 
 Stay tuned!
  We’ll dive into each Fusion Card and each Breakout Board in detail, including Turnout, Detection, PWM, Button, Audio, and more.

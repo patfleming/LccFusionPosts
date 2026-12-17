@@ -41,7 +41,7 @@ This episode focuses on how these pieces fit together in a simple, realistic, st
 
 ## What this episode covers
 
-### 🚆 **A Simple Three-Device Installation**
+### **A Simple Three-Device Installation**
 
 Nelson and Harrison begin with a straightforward setup:  
 one detected block, one signal mast, and one turnout.  
@@ -49,7 +49,7 @@ Each device uses its own Fusion card and its own breakout board, all powered and
 
 The goal is to demonstrate how **quickly a Fusion installation comes together** without soldering complex control panels or writing any firmware.
 
-### ⚙️ **How the Cards Connect**
+### **How the Cards Connect**
 
 The episode highlights how:
 
@@ -62,13 +62,13 @@ The episode highlights how:
 Nelson wonders how much wiring is needed.  
 Harrison explains how **breakouts keep the wiring extremely short**, making installation neat and reliable.
 
-### 🛠️ **Basic CDI Configuration**
+### **Basic CDI Configuration**
 
 Most CDI fields use **safe defaults**, and the Node Card automatically identifies connected cards.  
 Only a few settings typically need changing — like device labels or addresses.  
 Simple control, such as **a button turning a device on or off**, requires **no logic**, since CDI can map these actions directly.
 
-### 🧠 **When Logic Is Needed**
+### **When Logic Is Needed**
 
 Logic comes into play when **conditions** matter.  
 Signals are the perfect example.
@@ -81,7 +81,7 @@ In the episode, the Node Card is configured so that:
 All logic lives **only** in the Node Card.  
 The BOD Card and PWM Card simply report their data and respond to events — they never run logic themselves.
 
-### 🔁 **End-to-End Example**
+### **End-to-End Example**
 
 The podcast walks through the complete flow:
 
@@ -94,7 +94,7 @@ The podcast walks through the complete flow:
 Nelson captures it perfectly:  
 **“Block → Node → Logic → Signal.”**
 
-### 📈 **Scaling the Hardware**
+### **Scaling the Hardware**
 
 Growing the system is simple:
 
@@ -105,7 +105,7 @@ Growing the system is simple:
 The installation pattern never changes—  
 **cards plug into the Hub, breakouts mount near the device, and wiring stays short.**
 
-### 🧩 **When Logic Becomes More Sophisticated**
+### **When Logic Becomes More Sophisticated**
 
 The episode lightly touches on cases where logic becomes richer, such as:
 
@@ -116,7 +116,7 @@ The episode lightly touches on cases where logic becomes richer, such as:
 Even in these cases, rules remain readable and manageable.  
 Fusion grows **horizontally**, not in difficulty.
 
-### 🎬 **Bringing It All Together**
+### **Bringing It All Together**
 
 To finish the example, the episode summarizes the entire cycle:
 

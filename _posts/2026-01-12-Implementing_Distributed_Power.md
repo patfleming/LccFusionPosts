@@ -1,6 +1,6 @@
 ---
 title: "Implementing Distributed Power in a Layout-Centric System"
-excerpt: "Well-planned layouts already distribute power, but modern electronics require clean, regulated, and protected supplies. This tutorial explains how distributed power is implemented using three power levels, centralized hubs, optional downstream distribution, and local board-level conversion. By combining layout power, regulated pod power, and on-board protection, the system balances capacity, wiring simplicity, and electrical isolation."
+excerpt: "Well-planned layouts already distribute power, but modern electronics require clean, regulated, and protected supplies. This tutorial explains how distributed power is implemented using three power levels, centralized hubs, optional downstream distribution, and local board-level conversion. By combining layout power, regulated Node Bus power, and on-board protection, the system balances capacity, wiring simplicity, and electrical isolation."
 
 date: 2026-01-12
 
@@ -31,7 +31,7 @@ The system is designed around three distinct power levels, each serving a specif
    High-capacity power distributed under the layout via the accessory bus.
 
 2. **Centralized Regulated Power**  
-   Clean, regulated DC power provided to logic cards grouped together in a pod.
+   Clean, regulated DC power provided to logic cards grouped together on a Node Bus.
 
 3. **Local Board Power**  
    Regulated power generated directly on breakout boards for devices with higher current, distance, or noise sensitivity requirements.
@@ -42,7 +42,7 @@ Each level exists to balance current capacity, wiring distance, and electrical n
 
 ## Centralized Power Distribution via the Node Bus Hub
 
-Centralized cards within a pod receive power directly from the layout’s accessory bus. The Node Bus Hub distributes this power to cards using a controlled backplane connection.
+Centralized cards on a Node Bus receive power directly from the layout’s accessory bus. The Node Bus Hub distributes this power to cards using a controlled backplane connection.
 
 Key characteristics:
 - High-current layout power is kept localized
@@ -55,7 +55,7 @@ This forms the electrical “core” of the system.
 
 ## Optional Power Distribution to Remote Boards
 
-From the centralized pod, clean regulated power can optionally be distributed to breakout boards over network cables.
+From the centralized Node Bus, clean regulated power can optionally be distributed to breakout boards over network cables.
 
 This option:
 - Reduces wiring complexity
@@ -120,7 +120,7 @@ This approach improves reliability while maintaining flexibility.
 
 ## Overcurrent Protection Strategy
 
-Power protection is applied in stages rather than at a single point. Centralized supplies protect the pod as a whole, while individual boards include local protection appropriate to their expected load. This limits fault energy, prevents cascading failures, and keeps wiring mistakes or device faults contained to the smallest possible area.
+Power protection is applied in stages rather than at a single point. Centralized supplies protect the Node Bus as a whole, while individual boards include local protection appropriate to their expected load. This limits fault energy, prevents cascading failures, and keeps wiring mistakes or device faults contained to the smallest possible area.
 
 Protection choices favor simplicity and predictability over absolute optimization, reflecting the mixed loads and variable conditions found under a layout.
 

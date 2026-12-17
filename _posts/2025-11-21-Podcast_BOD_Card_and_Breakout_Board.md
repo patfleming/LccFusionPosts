@@ -42,14 +42,14 @@ These two boards work together to deliver **accurate**, **modular**, and **layou
 
 ## What these episodes cover
 
-### 🚦 **Understanding Block Occupancy Detection**
+### Understanding Block Occupancy Detection
 
 - What “block detection” means in an LCC Fusion layout
 - Why Fusion uses *current-sensing* for reliable occupancy reporting  
-- How each BOD Card supports **8 detection channels**
+- How each BOD Card supports **8 detection inputs**
 - How each Block Breakout Board connects to **4 blocks**, and why a BOD Card supports two breakout boards (total of **8 blocks**)
 
-### 🔌 **How the BOD Card Works**
+### How the BOD Card Works
 
 - Measuring block current to detect train presence  
 - Key components used for stable detection  
@@ -57,21 +57,21 @@ These two boards work together to deliver **accurate**, **modular**, and **layou
 - “No solder jumpers” design—plug in network cables and go  
 - How the BOD Card sends LCC Events to the CAN Bus for automations, signals, sound triggers, etc.
 
-### 🧱 **The Block Breakout Board**
+### The Block Breakout Board
 
 - The four input/output connectors for Mainline and Block wiring  
 - Using simple network cables to connect Block Breakout Boards to the BOD Card  
 - Why Breakout Boards reduce wiring complexity on your layout fascia or under the benchwork  
 - How the board helps keep detection reliable even with long runs
 
-### 🧩 **Integrating Detection Into an LCC Layout**
+### Integrating Detection Into an LCC Layout
 
 - How multiple BOD Cards can be distributed around the layout  
 - How Fusion uses **LCC Events** so signals, logic, and automation respond instantly  
 - Pairing BOD Cards with BSD (Short Detection), BRD (Reversing Loop Detection), and BLVD cards  
 - Tips on locating cards for best power and cable routing
 
-### 🔧 **Best Practices**
+### Best Practices
 
 - Choosing where each detected block begins and ends  
 - Avoiding false positives by grouping feeders correctly  
